@@ -7,8 +7,8 @@
 <meta name="description" content="Md. Abul Hasnat, PMP: Project Manager in industrial automation, electrification and EPC delivery. Projects, expertise, career and contact.">
 <meta name="author" content="Md. Abul Hasnat">
 <meta name="theme-color" content="#0b1220">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1220'/%3E%3Cpath d='M16 6l10 10-10 10L6 16z' fill='%23c9a86a'/%3E%3C/svg%3E">
-<link rel="canonical" href="https://hasnat26.github.io/project-manager-portfolio/"><meta property="og:url" content="https://hasnat26.github.io/project-manager-portfolio/"><meta property="og:image" content="https://hasnat26.github.io/project-manager-portfolio/og.png?v=2"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="canonical" href="https://hasnat26.github.io/project-manager-portfolio/"><meta property="og:url" content="https://hasnat26.github.io/project-manager-portfolio/"><meta property="og:image" content="https://hasnat26.github.io/project-manager-portfolio/og.png?v=3"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website"><meta property="og:title" content="Md. Abul Hasnat | Project Manager"><meta property="og:description" content="Md. Abul Hasnat, PMP: Project Manager in industrial automation, electrification and EPC delivery. Projects, expertise, career and contact.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Md. Abul Hasnat","jobTitle":"Project Manager","worksFor":{"@type":"Organization","name":"ABB Limited"},"address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"sameAs":["https://www.linkedin.com/in/hasnat26"]}</script>
@@ -126,7 +126,6 @@ details{border-block:1px solid var(--line)}summary{cursor:pointer;font-weight:70
 </style>
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-:root{--bg:#fff;--alt:#f4f6fa}
 .hero{background:var(--alt);color:var(--ink);border-bottom:1px solid var(--line)}.hero::before{display:none}
 .hgrid{padding-block:clamp(48px,6vw,88px) clamp(100px,9vw,132px)}
 .name{font-size:clamp(2.2rem,5vw,4rem);text-transform:none;letter-spacing:-.03em}
@@ -146,9 +145,36 @@ section{padding-block-start:clamp(64px,7vw,96px)}#impact{padding-top:0}
 .flow{background:var(--alt);border:1px solid var(--line);border-radius:16px;padding:32px 16px}
 @media(max-width:1100px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.wide{grid-column:1/-1}}
 @media(max-width:900px){.feature,.feature:nth-child(even){grid-template-columns:minmax(0,1fr)}.feature .art{height:180px}.flow{padding:24px 20px}}
-@media(max-width:760px){.pgrid{grid-template-columns:minmax(0,1fr)}.small .art{display:none}.portrait{max-width:220px}.hgrid{padding-block:28px 96px}}
+@media(max-width:760px){.pgrid{grid-template-columns:minmax(0,1fr)}.small .art{display:none}.portrait{max-width:220px;order:0;justify-self:start;margin-top:28px}.hgrid{padding-block:40px 96px}}
 @media(max-width:1100px){.title span::after{content:none!important}}
 @media(orientation:landscape) and (max-height:500px){.hgrid{align-items:start;padding-top:24px}.portrait{max-width:220px}}
+:root[data-theme="dark"]{--bg:#0b1220;--alt:#0e1728;--panel:#131e33;--ink:#f1f5fb;--mute:#a8b6cd;--line:#24324c;--blue:#7ba6ff;--goldt:#d9bd84;--shadow:0 18px 40px -22px #000c;color-scheme:dark}
+.hero{background:radial-gradient(ellipse at 82% 18%,#1b3767 0,transparent 42%),linear-gradient(125deg,#0b1220 0%,#101d35 62%,#12264a 100%);color:#f8fafc;border:0}
+.hero::before{display:block;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,#000 0%,#0000 90%)}
+.hgrid{padding-block:clamp(64px,8vw,112px) clamp(100px,10vw,138px)}
+.name{font-size:clamp(1.9rem,3vw,2.7rem);font-weight:750;color:#f8fafc;letter-spacing:-.035em}
+.title{color:#e0c58c;font-size:.92rem;letter-spacing:.025em}
+.title span:not(:last-child)::after{color:#ffffff66}
+.hero h1{font-size:clamp(2.2rem,4.4vw,3.8rem);line-height:1.08;max-width:18ch;margin-top:30px;padding-top:26px;letter-spacing:-.035em}
+.hero h1::before{width:58px;height:3px;border-radius:4px}
+.hero h1 em{display:block;color:#9bbcff}
+.lead{color:#c3cee0;max-width:55ch;margin-top:20px;font-size:1.02rem}
+.hero .btn{min-height:50px;border-radius:8px;border-color:#ffffff45;color:#f8fafc;background:#ffffff0a}
+.hero .btn:hover{background:#ffffff16;border-color:#e0c58c}
+.hero .btn.pri{background:#356df3;border-color:#356df3}
+.hero .btn.pri:hover{background:#2559d6}
+.portrait{max-width:360px}
+.frame{padding:0 14px 14px 0}
+.frame::before{display:block;inset:18px 0 0 18px;border:1px solid #d9bd84;border-radius:22px}
+.portrait img{border:1px solid #ffffff30;border-radius:20px;box-shadow:0 30px 70px -30px #000c}
+.portrait figcaption{background:#0b1220;border-color:#d9bd8470;color:#e8edf7}
+.metrics li{border-top:3px solid var(--gold);border-radius:14px;padding:24px 20px;box-shadow:0 16px 36px -24px #0b122055}
+.head{margin-bottom:36px}
+.head h2{letter-spacing:-.035em}
+.eyebrow{color:var(--goldt);font-family:"IBM Plex Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:.75rem}
+.proj,.card,.creds li{border-radius:16px;box-shadow:0 12px 32px -28px #0b122099}
+.proj:hover,.card:hover{box-shadow:0 22px 44px -28px #0b122066}
+@media(max-width:760px){.hgrid{padding-block:42px 96px}.hero h1{font-size:clamp(2rem,8vw,3rem);max-width:22ch}.portrait{max-width:240px}}
 </style>
 <style>
 .filters{display:none;flex-wrap:wrap;gap:8px;margin-bottom:24px}.js .filters{display:flex}
@@ -175,11 +201,45 @@ section{padding-block-start:24px}.metrics{margin:0;grid-template-columns:repeat(
 .proj,.card,.creds li,.time>li{break-inside:avoid}h2,.head{break-after:avoid}
 #mail,.title{color:#000}}
 </style>
+<style>
+.brand{display:inline-flex;align-items:center;gap:11px;text-decoration:none}
+.brand-mark{width:28px;height:28px;flex:none;filter:drop-shadow(0 3px 8px #0006)}
+.tool{display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.tool:hover{transform:translateY(-1px);border-color:#d9bd84;background:#ffffff0b}
+.tool:active,.btn:active,.filters button:active,.more:active{transform:scale(.97)}
+.tool svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tool .sun,.tool .sun-rays{display:none}
+.tool.is-dark .moon{display:none}
+.tool.is-dark .sun,.tool.is-dark .sun-rays{display:block}
+.menu-line{transition:transform .2s ease,opacity .2s ease;transform-origin:10px 10px}
+#burger.is-open .menu-line--top{transform:translateY(5px) rotate(45deg)}
+#burger.is-open .menu-line--middle{opacity:0}
+#burger.is-open .menu-line--bottom{transform:translateY(-5px) rotate(-45deg)}
+#menu a{transition:color .18s ease,background .18s ease,transform .18s ease}
+#menu a:hover{background:#ffffff0c;border-radius:7px;transform:translateY(-1px)}
+.hero .btn{transition:transform .18s ease,background .18s ease,border-color .18s ease,box-shadow .18s ease}
+.hero .btn:hover{box-shadow:0 10px 24px -16px #8fb2ff}
+.filters{align-items:center}
+.filters button,.more{transition:transform .18s ease,background .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease}
+.filters button:hover:not([aria-pressed=true]),.more:hover{transform:translateY(-2px);border-color:var(--blue);box-shadow:0 8px 18px -14px #2563eb}
+.filter-status{margin-left:auto;color:var(--mute);font-size:.84rem;font-weight:600}
+.more::after{content:"+";display:inline-block;margin-left:9px;font-size:1.1rem;transition:transform .18s ease}
+.pbody:not(.shut)>.more::after,.time .card:not(.shut)>.more::after{content:"−"}
+details summary{list-style:none;transition:color .18s ease}
+details summary::-webkit-details-marker{display:none}
+details summary:hover{color:var(--ink)}
+details summary::after{content:"+";float:right;color:var(--goldt);font-size:1.15rem;line-height:1}
+details[open] summary::after{content:"−"}
+.dock a{display:flex;align-items:center;justify-content:center;gap:8px;transition:transform .18s ease,filter .18s ease}
+.dock a:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.dock svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:520px){.brand-mark{width:24px;height:24px}.brand{gap:8px}.filter-status{width:100%;margin:2px 0 0}}
+</style>
 <style>.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="w bar"><a class="brand" href="#home"><i></i>Abul Hasnat</a><button class="tool" id="theme" type="button">Theme</button><button class="tool" id="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button><nav id="menu" aria-label="Main"><a href="#impact">Impact</a><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="#delivery">Delivery</a><a href="#career">Career</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav></div></header>
+<header class="top"><div class="w bar"><a class="brand" href="#home"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M20 2.5 35 11v18L20 37.5 5 29V11Z" fill="#132449" stroke="#d9bd84" stroke-width="1.5"/><path d="m11 27 9-17 9 17M14.5 21h11M23.5 21v6" fill="none" stroke="#f1d89f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg><span>Abul Hasnat</span></a><button class="tool" id="theme" type="button"><svg class="theme-icon" viewBox="0 0 20 20" aria-hidden="true"><path class="moon" d="M16.8 12.2A7.4 7.4 0 0 1 7.8 3.2 7.5 7.5 0 1 0 16.8 12.2Z"/><circle class="sun" cx="10" cy="10" r="3.2"/><path class="sun-rays" d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6 16 16M16 4l-1.4 1.4M5.4 14.6 4 16"/></svg><span class="tool-label">Dark</span></button><button class="tool" id="burger" type="button" aria-expanded="false" aria-controls="menu"><svg class="menu-icon" viewBox="0 0 20 20" aria-hidden="true"><path class="menu-line menu-line--top" d="M3 5h14"/><path class="menu-line menu-line--middle" d="M3 10h14"/><path class="menu-line menu-line--bottom" d="M3 15h14"/></svg><span class="tool-label">Menu</span></button><nav id="menu" aria-label="Main"><a href="#impact">Impact</a><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="#delivery">Delivery</a><a href="#career">Career</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav></div></header>
 <main id="main">
 <div class="hero" id="home"><div class="w hgrid">
 <div class="enter"><p class="name">Md. Abul Hasnat</p><p class="title"><span>Project Manager</span><span>Industrial Automation</span><span>EPC &amp; Electrification</span></p>
@@ -206,10 +266,10 @@ section{padding-block-start:24px}.metrics{margin:0;grid-template-columns:repeat(
 (()=>{const $=s=>document.querySelector(s),root=document.documentElement,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t}catch(e){}
 const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-const tb=$('#theme'),meta=$('meta[name=theme-color]'),label=()=>{const d=isDark();tb.textContent=d?'Light':'Dark';tb.setAttribute('aria-label','Switch to '+(d?'light':'dark')+' theme');meta&&meta.setAttribute('content','#0b1220')};label();
+const tb=$('#theme'),meta=$('meta[name=theme-color]'),label=()=>{const d=isDark();tb.querySelector('.tool-label').textContent=d?'Light':'Dark';tb.classList.toggle('is-dark',d);tb.setAttribute('aria-label','Switch to '+(d?'light':'dark')+' theme');meta&&meta.setAttribute('content',d?'#0b1220':'#f8fafc')};label();
 tb.onclick=()=>{root.dataset.theme=isDark()?'light':'dark';label();try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}};
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',label);
-const menu=$('#menu'),burger=$('#burger'),set=o=>{menu.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);burger.textContent=o?'Close':'Menu'};
+const menu=$('#menu'),burger=$('#burger'),set=o=>{menu.classList.toggle('open',o);burger.classList.toggle('is-open',o);burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close navigation':'Open navigation');burger.querySelector('.tool-label').textContent=o?'Close':'Menu'};
 burger.onclick=()=>set(!menu.classList.contains('open'));
 menu.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
 document.addEventListener('click',e=>{if(!e.target.closest('.top'))set(false)});
@@ -231,7 +291,7 @@ timer=setTimeout(()=>{c.textContent='Copy email';st.textContent=''},ok?3000:8000
 c.onclick=async()=>{const t=m.textContent.trim();try{await navigator.clipboard.writeText(t);done(true)}catch(e){done(legacy(t))}};
 })();
 </script>
-<nav class="dock" aria-label="Quick contact"><a href="mailto:hasnat.ece26@gmail.com">Email</a><a href="https://www.linkedin.com/in/hasnat26" rel="noopener">LinkedIn</a></nav>
+<nav class="dock" aria-label="Quick contact"><a href="mailto:hasnat.ece26@gmail.com"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 5.5h15v9h-15zM3 6l7 5 7-5"/></svg>Email</a><a href="https://www.linkedin.com/in/hasnat26" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5h3v9H3zM4.5 3.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM9 7.5h3v1.3c.6-1 1.5-1.5 2.7-1.5 2.3 0 3.3 1.4 3.3 4v5.2h-3v-4.6c0-1.3-.4-2.1-1.6-2.1-1.3 0-1.5 1-1.5 2.2v4.5H9z"/></svg>LinkedIn</a></nav>
 <script>
 (()=>{const all=s=>[...document.querySelectorAll(s)];
 all('.feature .pbody,.time .card').forEach(box=>{const b=document.createElement('button');b.type='button';b.className='more';
@@ -239,9 +299,10 @@ const set=shut=>{box.classList.toggle('shut',shut);b.textContent=shut?'Show deta
 b.onclick=()=>set(!box.classList.contains('shut'));box.appendChild(b);set(true)});
 const projects=all('.proj'),grid=document.querySelector('.pgrid'),sector=p=>p.querySelector('.pbody .eyebrow').textContent.split('·')[0].trim();
 const bar=document.createElement('div');bar.className='filters';bar.setAttribute('role','group');bar.setAttribute('aria-label','Filter projects by sector');
+const status=document.createElement('span');status.className='filter-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');bar.appendChild(status);
 const pick=name=>{projects.forEach(p=>{p.hidden=name!=='All'&&sector(p)!==name;p.classList.remove('reveal')});
-grid.hidden=![...grid.children].some(p=>!p.hidden);[...bar.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===name))};
-['All',...new Set(projects.map(sector))].forEach(n=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.onclick=()=>pick(n);bar.appendChild(b)});
+grid.hidden=![...grid.children].some(p=>!p.hidden);const count=projects.filter(p=>!p.hidden).length;status.textContent=`${count} ${count===1?'project':'projects'}`;bar.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===name))};
+['All',...new Set(projects.map(sector))].forEach(n=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.onclick=()=>pick(n);bar.insertBefore(b,status)});
 document.querySelector('#projects .head').after(bar);pick('All');
 let opened=[];addEventListener('beforeprint',()=>{pick('All');opened=all('details:not([open])');opened.forEach(d=>d.open=true)});
 addEventListener('afterprint',()=>opened.forEach(d=>d.open=false));
